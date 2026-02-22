@@ -1,4 +1,4 @@
-const VALID_CURRENCIES = ["usd", "eur", "gbp", "inr"];
+const VALID_CURRENCIES = ["usd", "eur", "gbp", "inr", "jpy", "aud"];
 
 exports.isValidAmount = (amount) => {
   return typeof amount === "number" && amount > 0 && amount <= 999999;
